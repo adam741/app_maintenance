@@ -1,4 +1,4 @@
-package com.malekexpress.admin
+package mahmoudiyah.market.app
 
 import io.flutter.embedding.android.FlutterActivity
 
