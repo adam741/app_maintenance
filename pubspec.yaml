@@ -1,7 +1,7 @@
 name: hasoub_store
 description: "A simple store app to browse products by category."
 publish_to: 'none'
-version: 2.1.1+30
+version: 2.1.1+40
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
