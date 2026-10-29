@@ -3,7 +3,7 @@ workflows:
     environment:
       flutter: 3.44.8
       android_signing:
-        - Aser
+        - Hasoub
     scripts:
       - name: Set up key.properties from Codemagic keystore
         script: |
