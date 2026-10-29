@@ -1,4 +1,4 @@
-package hyper.khairat.zman.app
+package mahmoudiyah.market.app
 
 import io.flutter.embedding.android.FlutterActivity
 
