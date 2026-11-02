@@ -1,4 +1,4 @@
-package com.emart.shop
+package com.emart.sales_app
 
 import io.flutter.embedding.android.FlutterActivity
 
