@@ -1,4 +1,4 @@
-package mahmoudiyah.market.app
+package com.emart.shop
 
 import io.flutter.embedding.android.FlutterActivity
 
