@@ -98,7 +98,7 @@ class _MaintenanceBody extends StatelessWidget {
             ),
             const SizedBox(height: 24),
             Text(
-              'التطبيق في وضع الصيانة',
+              'Our app is in maintenance mode',
               textAlign: TextAlign.center,
               style: GoogleFonts.poppins(
                 color: AppColors.textDark,
@@ -108,7 +108,7 @@ class _MaintenanceBody extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             Text(
-              'سنعود قريباً',
+              'We will be back soon',
               textAlign: TextAlign.center,
               style: GoogleFonts.poppins(
                 color: AppColors.textMuted,
